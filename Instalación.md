@@ -1,6 +1,6 @@
 # Instalación
 
-### Stack tecnologico
+### Stack tecnológico
 
 * #### Backend  
  
