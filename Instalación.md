@@ -4,9 +4,12 @@
 
 * #### Backend  
  
-  Java 8   
+  Java 8 
+  
   Hibernate 
+
   Spring
+
   MySQL   
 
 * #### Frontend
