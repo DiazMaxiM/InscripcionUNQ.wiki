@@ -2,7 +2,7 @@
 
 ### Completar Encuesta
 
-El Estudiante selecciona las materias en que desea pre inscribirse. Al seleccionar una materia y ésta ofrecer solo una comisión se debe realiza la inscripción directamente, caso contrario debe seleccionar la comisión desde una venta que contiene las distintas comisiones con respectivos horarios. En caso del estudiante seleccione una  comisión de una materia que se superponga con alguna comisión ya seleccionada, se le debe informar y anular la inscripción de dicha materia. Una vez que el estudiante hace click en el botón 'Finalizar', se valida que al menos haya seleccionado una materia y en ese caso se lo redirecciona a la última pantalla de la encuesta.
+El Estudiante selecciona las materias en que desea pre inscribirse. Al seleccionar una materia y ésta ofrecer solo una comisión se debe realiza la inscripción directamente, caso contrario debe seleccionar la comisión desde una venta que contiene las distintas comisiones con respectivos horarios. En caso del estudiante seleccione una  comisión de una materia que se superpone con alguna comisión ya seleccionada, se le debe informar y anular la inscripción de dicha materia. Una vez que el estudiante hace click en el botón 'Finalizar', se valida que al menos haya seleccionado una materia y en ese caso se lo redirecciona a la última pantalla de la encuesta.
 
 ### Descargar Certificado de pre inscripción / salir 
 
