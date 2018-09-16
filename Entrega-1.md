@@ -6,7 +6,7 @@ El Estudiante selecciona las materias en que desea pre inscribirse. Al seleccion
 
 ### Descargar Certificado de pre inscripción / salir 
 
-El Estudiante llega a la última pantalla de la encuesta, ahí tiene las opciones de descargar el certificado de pre inscripción y salir de la aplicación. Si hace click en descargar el certificado se le deberá descargar un pdf con el nombre 'certificado-de-pre-inscripcion.pdf' caso contrario se debe informar y enviar a la pantalla de inicio. En caso de hacer click en 'salir' se lp deberá redireccionar a la pantalla de inicio.
+El Estudiante llega a la última pantalla de la encuesta, ahí tiene las opciones de descargar el certificado de pre inscripción y salir de la aplicación. Si hace click en descargar el certificado se le deberá descargar un pdf con el nombre 'certificado-de-pre-inscripcion.pdf' caso contrario se debe informar y enviar a la pantalla de inicio. En caso de hacer click en 'salir' se lo deberá redireccionar a la pantalla de inicio.
 
 ### Editar la encuesta luego de haber completado la primera vez 
 
