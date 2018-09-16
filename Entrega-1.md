@@ -10,7 +10,7 @@ El Estudiante llega a la última pantalla de la encuesta, ahí tiene las opcione
 
 ### Editar la encuesta luego de haber completado la primera vez 
 
-El Estudiante ingresa a la aplicación para editar su encuesta. Si la misma se encuentra vigente éste puede visualizar las materias seleccionas anteriormente, pudiendo deseleccionar o agregar nuevas materias manteniendo la misma lógica descrita en el caso de uso 'Completar Encuesta'. Caso contrario se le deberá informar al estudiante que no puede editar la encuesta y redireccionarlo a la pantalla de inicio, en caso de que tenga una sola encuesta o quedarse en la misma pantalla si hay más encuestas.
+El Estudiante ingresa a la aplicación para editar su encuesta. Si la misma se encuentra vigente éste puede visualizar las materias seleccionas anteriormente, pudiendo deseleccionar o agregar nuevas materias manteniendo la misma lógica descrita en el caso de uso 'Completar Encuesta'. Caso contrario se le deberá informar al estudiante que no puede editar la encuesta y redireccionarlo a la pantalla de inicio, en caso de que tenga una sola encuesta o quedarse en la misma pantalla si hay más encuestas por completar.
 
 
 
