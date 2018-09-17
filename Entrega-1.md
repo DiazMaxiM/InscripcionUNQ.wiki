@@ -8,7 +8,7 @@ El Estudiante selecciona las materias en que desea pre inscribirse. Al seleccion
 
 El Estudiante llega a la última pantalla de la encuesta, ahí tiene las opciones de descargar el certificado de pre inscripción y salir de la aplicación. Si hace click en descargar el certificado se le deberá descargar un pdf con el nombre 'certificado-de-pre-inscripcion.pdf' caso contrario se debe informar y enviar a la pantalla de inicio. En caso de hacer click en 'salir' se lo deberá redireccionar a la pantalla de inicio.
 
-### Editar la encuesta luego de haber completado la primera vez 
+### Editar la encuesta luego de haberla completado la primera vez 
 
 El Estudiante ingresa a la aplicación para editar su encuesta. Si la misma se encuentra vigente éste puede visualizar las materias seleccionas anteriormente, pudiendo deseleccionar o agregar nuevas materias manteniendo la misma lógica descrita en el caso de uso 'Completar Encuesta'. Caso contrario se le deberá informar al estudiante que no puede editar la encuesta y redireccionarlo a la pantalla de inicio, en caso de que tenga una sola encuesta o quedarse en la misma pantalla si hay más encuestas por completar.
 
