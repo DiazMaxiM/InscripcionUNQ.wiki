@@ -18,7 +18,7 @@ El estudiante ingresa a la aplicación para editar su encuesta. Si la misma se e
 
 ### Diagrama de casos de uso
 
-![](https://drive.google.com/uc?export=view&id=1Jgwgibxkvy8g14hK_BvbjFikQPKx5uys)
+![](https://drive.google.com/uc?export=view&id=1RKluHibFbOLdTpPNBQjKGJU5F_I-eWS4)
 
 
 
