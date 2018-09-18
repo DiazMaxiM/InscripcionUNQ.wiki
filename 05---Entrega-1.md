@@ -16,8 +16,6 @@ Si clickea en descargar el certificado, se le deberá descargar un archivo .pdf 
 
 El estudiante ingresa a la aplicación para editar su encuesta. Si la misma se encuentra vigente éste puede visualizar las materias seleccionadas anteriormente, teniendo la opción de deseleccionar o agregar nuevas materias manteniendo la misma lógica descrita en el caso de uso 'Completar encuesta'. 
 
-En caso de que la fecha de vigencia de la encuesta haya expirado, se le deberá informar al estudiante que no puede editar la encuesta y redireccionarlo a la pantalla de inicio, en caso de que tenga una sola encuesta o quedarse en la misma pantalla si hay más encuestas por completar.
-
 ### Diagrama de casos de uso
 
 ![](https://drive.google.com/uc?export=view&id=1Jgwgibxkvy8g14hK_BvbjFikQPKx5uys)
