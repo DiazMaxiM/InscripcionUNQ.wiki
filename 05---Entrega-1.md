@@ -20,6 +20,8 @@ El estudiante ingresa a la aplicación para editar su encuesta. Si la misma se e
 
 ![](https://drive.google.com/uc?export=view&id=1RKluHibFbOLdTpPNBQjKGJU5F_I-eWS4)
 
+![](https://drive.google.com/uc?export=view&id=1U7VXwXr4fd1RVBBhd77S3-0NeUrIT96B)
 
+![](https://drive.google.com/uc?export=view&id=1AoKGhpV0a42gdvPby2oKs1y-dudX2dEY)
 
-
+![](https://drive.google.com/uc?export=view&id=1ATT3e3eyj3Rm57xwKsMwYGV9GZ8yuSuK)
