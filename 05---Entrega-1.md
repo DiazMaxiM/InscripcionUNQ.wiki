@@ -25,3 +25,7 @@ El estudiante ingresa a la aplicación para editar su encuesta. Si la misma se e
 ![](https://drive.google.com/uc?export=view&id=1AoKGhpV0a42gdvPby2oKs1y-dudX2dEY)
 
 ![](https://drive.google.com/uc?export=view&id=1ATT3e3eyj3Rm57xwKsMwYGV9GZ8yuSuK)
+
+### Diagrama entidad-relación
+
+![](https://drive.google.com/uc?export=view&id=1AGcYTNjgJHuUxrn00kWfyEknlDxpJi8I)
