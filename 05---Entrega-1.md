@@ -29,6 +29,11 @@ El usuario ingresa su email, contraseña y hace click en el botón 'Ingresar', S
 
 ![](https://drive.google.com/uc?export=view&id=1ATT3e3eyj3Rm57xwKsMwYGV9GZ8yuSuK)
 
+![](https://drive.google.com/uc?export=view&id=12NWFiCpudwetoagJZXjXkg0ircpSSbx_)
+
+![](https://drive.google.com/uc?export=view&id=1BOCbKIQ8Rqq2gGsV1ParFwn9GM5A8tOM)
+
+
 ### Diagrama entidad-relación
 
 ![](https://drive.google.com/uc?export=view&id=1AGcYTNjgJHuUxrn00kWfyEknlDxpJi8I)
