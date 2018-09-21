@@ -17,7 +17,7 @@ Si clickea en descargar el certificado, se le deberá descargar un archivo .pdf 
 El estudiante ingresa a la aplicación para editar su encuesta. Si la misma se encuentra vigente éste puede visualizar las materias seleccionadas anteriormente, teniendo la opción de deseleccionar o agregar nuevas materias manteniendo la misma lógica descrita en el caso de uso 'Completar encuesta'. 
 
 ### Ingreso usuario para la gestión de la encuesta
-El usuario ingresa su email, contraseña y hace click en el botón 'Ingresar', Si los datos que ingreso son correctos se lo redirecciona a la pagina principal donde puede visualizar las distintas tareas que implica la gestión de la encuesta. En caso contrario se le informa el tipo de error con respecto al email y contraseña ingresado
+El usuario ingresa su email, contraseña y hace click en el botón 'Ingresar', Si los datos que ingreso son correctos se lo redirecciona a la pagina principal donde puede visualizar las distintas tareas que implica la gestión de la encuesta. En caso contrario se le informa el tipo de error con respecto al email y contraseña ingresado.
 
 ### Diagrama de casos de uso
 
