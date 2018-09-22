@@ -10,7 +10,7 @@ Facilitación del proceso de carga de datos de los alumnos en la encuesta de int
 
 ## Más información
 
-* [Visión del proyecto](https://github.com/DiazMaxiM/InscripcionUNQ/wiki/Visi%C3%B3n)
+* [Visión del proyecto](02---Vision)
 
 * Instalación del entorno
 
