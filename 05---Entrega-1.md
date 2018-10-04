@@ -4,11 +4,7 @@
 
 El estudiante debe seleccionar las materias en las que desea preinscribirse. Al seleccionar una materia, si ésta ofrece sólo una comisión, se debe realizar la inscripción directamente. En caso contrario, debe seleccionar la comisión desde una ventana que contiene las distintas comisiones con respectivos horarios. 
 
-En caso de que el estudiante seleccione una comisión de una materia que se superpone con alguna otra comisión ya seleccionada, se le debe informar y anular la inscripción de dicha materia. Una vez que el estudiante hace click en el botón 'Finalizar', se valida que al menos haya seleccionado una materia y en ese caso se lo redirecciona a la última pantalla de la encuesta.
-
-### Descargar certificado de preinscripción / Salir 
-
-Una vez que el estudiante completa la encuesta es dirigido a la última pantalla donde se presentan las opciones para descargar el certificado de la preinscripción y, finalmente, salir de la aplicación. 
+En caso de que el estudiante seleccione una comisión de una materia que se superpone con alguna otra comisión ya seleccionada, se le debe informar y anular la inscripción de dicha materia. Una vez que el estudiante hace click en el botón 'Finalizar', se valida que al menos haya seleccionado una materia y en ese caso se lo redirecciona a la última pantalla de la encuesta, donde se presentan las opciones para descargar el certificado de la preinscripción y, finalmente, salir de la aplicación. 
 
 Si clickea en descargar el certificado, se le deberá descargar un archivo .pdf con el nombre 'certificado-de-pre-inscripcion.pdf' y en caso de hacer click en el botón 'Salir' se redireccionará a la pantalla de inicio.
 
@@ -24,8 +20,6 @@ El usuario ingresa su email, contraseña y hace click en el botón 'Ingresar', S
 ![](https://drive.google.com/uc?export=view&id=1RKluHibFbOLdTpPNBQjKGJU5F_I-eWS4)
 
 ![](https://drive.google.com/uc?export=view&id=1U7VXwXr4fd1RVBBhd77S3-0NeUrIT96B)
-
-![](https://drive.google.com/uc?export=view&id=1AoKGhpV0a42gdvPby2oKs1y-dudX2dEY)
 
 ![](https://drive.google.com/uc?export=view&id=1ATT3e3eyj3Rm57xwKsMwYGV9GZ8yuSuK)
 
