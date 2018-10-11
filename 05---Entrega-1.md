@@ -15,13 +15,15 @@ El estudiante ingresa a la aplicación para editar su encuesta. Si la misma se e
 ### Ingreso usuario para la gestión de la encuesta
 El usuario ingresa su email, contraseña y hace click en el botón 'Ingresar', Si los datos que ingreso son correctos se lo redirecciona a la pagina principal donde puede visualizar las distintas tareas que implica la gestión de la encuesta. En caso contrario se le informa el tipo de error con respecto al email y contraseña ingresado.
 
+---
+
 ### Diagrama de casos de uso
 
-![](https://drive.google.com/uc?export=view&id=1RKluHibFbOLdTpPNBQjKGJU5F_I-eWS4)
+![](https://drive.google.com/uc?export=view&id=1UZnFRFsCieH5PNbdAUz6pthitzK2P_Ei)
 
-![](https://drive.google.com/uc?export=view&id=1U7VXwXr4fd1RVBBhd77S3-0NeUrIT96B)
+![](https://drive.google.com/uc?export=view&id=1ZibnSrGkzC9b1k3b5cj4t8gxPJm2Pwcs)
 
-![](https://drive.google.com/uc?export=view&id=1ATT3e3eyj3Rm57xwKsMwYGV9GZ8yuSuK)
+![](https://drive.google.com/uc?export=view&id=1VBua-BJixfuUIEpW6Y4oKRujvqWSdMpB)
 
 ![](https://drive.google.com/uc?export=view&id=12NWFiCpudwetoagJZXjXkg0ircpSSbx_)
 
