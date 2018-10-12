@@ -4,9 +4,11 @@
 
 ### Reportar incidencia 
 
+### Armar equivalencia 
+
 ### Diagrama de casos de uso
 
-![](https://drive.google.com/uc?export=view&id=1ndSFe_NA5xoxPw09bUu2lg9r8xkU52Qe)
+![](https://drive.google.com/uc?export=view&id=1xUQn4OR30Ux7Edfb3jgKB-5NUTq-_Huh)
 
 ![](https://drive.google.com/uc?export=view&id=1ZibnSrGkzC9b1k3b5cj4t8gxPJm2Pwcs)
 
