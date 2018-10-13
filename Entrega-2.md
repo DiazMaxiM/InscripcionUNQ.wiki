@@ -10,7 +10,7 @@
 
 ![](https://drive.google.com/uc?export=view&id=1uU05qcx8WffbRV-LZz-MsL4G38-SbK4N)
 
-### Equivalencia entre materias 
+### Equivalencias entre materias 
 ![](https://drive.google.com/uc?export=view&id=1zfuL5SEEajamBuGHLvuB7GariPOSkfO4)
 
 
