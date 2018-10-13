@@ -1,8 +1,10 @@
 ## Casos de uso
 
 ### Crear oferta académica
+El usuario debe tener cargado el período con el que se asociará la oferta académica y las comisiones, a su vez debe contar con las materias  
 
 ### Reportar incidencia 
+
 
 ### Armar equivalencia 
 
@@ -10,13 +12,9 @@
 
 ![](https://drive.google.com/uc?export=view&id=1xUQn4OR30Ux7Edfb3jgKB-5NUTq-_Huh)
 
-![](https://drive.google.com/uc?export=view&id=1ZibnSrGkzC9b1k3b5cj4t8gxPJm2Pwcs)
+![](https://drive.google.com/uc?export=view&id=1iqOYDZX3bErD1tELihs4ruWQlOi1FaVa)
 
-![](https://drive.google.com/uc?export=view&id=1VBua-BJixfuUIEpW6Y4oKRujvqWSdMpB)
 
-![](https://drive.google.com/uc?export=view&id=1KH2CyxbBrX71l9px83OtDD3NZGZPFBMM)
-
-![](https://drive.google.com/uc?export=view&id=1BOCbKIQ8Rqq2gGsV1ParFwn9GM5A8tOM)
 
 
 ### Diagrama entidad-relación
