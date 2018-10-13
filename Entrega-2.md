@@ -1,18 +1,17 @@
 ## Casos de uso
 
 ### Crear oferta académica
-El usuario debe tener cargado el período con el que se asociará la oferta académica y las comisiones, a su vez debe contar con las materias  
-
-### Reportar incidencia 
-
-
-### Armar equivalencia 
-
-### Diagrama de casos de uso
 
 ![](https://drive.google.com/uc?export=view&id=1xUQn4OR30Ux7Edfb3jgKB-5NUTq-_Huh)
 
-![](https://drive.google.com/uc?export=view&id=1iqOYDZX3bErD1tELihs4ruWQlOi1FaVa)
+![](https://drive.google.com/uc?export=view&id=1aHbKRc3NcM9OxK4FD4bOsDi8WCOoiJ98)
+
+### Reportar incidencia 
+
+![](https://drive.google.com/uc?export=view&id=1uU05qcx8WffbRV-LZz-MsL4G38-SbK4N)
+
+### Equivalencia entre materias 
+![](https://drive.google.com/uc?export=view&id=1zfuL5SEEajamBuGHLvuB7GariPOSkfO4)
 
 
 
