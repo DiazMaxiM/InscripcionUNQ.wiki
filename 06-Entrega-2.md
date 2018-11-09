@@ -2,7 +2,7 @@
 
 ### Crear oferta académica
 
-![](https://drive.google.com/uc?export=view&id=1xUQn4OR30Ux7Edfb3jgKB-5NUTq-_Huh)
+![](https://drive.google.com/uc?export=view&id=1lDMgSn3b91RWvpJIb7G0x-iZB3kPbhtJ)
 
 ![](https://drive.google.com/uc?export=view&id=1aHbKRc3NcM9OxK4FD4bOsDi8WCOoiJ98)
 
