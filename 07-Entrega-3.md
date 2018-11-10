@@ -40,4 +40,4 @@
 ---
 
 ### Diagrama entidad-relación
-![](https://drive.google.com/uc?export=view&id=1VKoUqvA7450LCQGSImXkk0Wtne0Qf8ZN)
+![](https://drive.google.com/uc?export=view&id=1LVPXcIuxEHv3BjaEVLAmZyEwmUfSoz1z)
